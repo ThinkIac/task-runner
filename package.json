@@ -8,18 +8,10 @@
   },
   "files": [
     "*.cjs",
-    "src",
-    "dist",
-    "scripts",
-    "docs",
-    "README.md",
-    "LICENSE"
+    "README.md"
   ],
   "scripts": {
-    "build": "node scripts/build.cjs",
-    "prepare": "npm run build",
-    "test": "npm run build && node --test test/*.test.cjs test/*.test.mjs",
-    "test:isolated": "npm run build && node scripts/isolated.cjs"
+    "test": "node --test test/*.test.cjs test/*.test.mjs"
   },
   "engines": {
     "node": ">=18"
@@ -32,8 +24,5 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ThinkIac/task-runner.git"
-  },
-  "devDependencies": {
-    "logostype": "git+https://github.com/ThinkIac/LogosType.git#acdcc6032ab94219e0d4a4d25b1538fb55fa19cf"
   }
 }
